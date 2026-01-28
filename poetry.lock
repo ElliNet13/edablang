@@ -3,5 +3,5 @@ package = []
 
 [metadata]
 lock-version = "2.0"
-python-versions = ">=3.10.0,<3.11"
-content-hash = "2bacfc8cb08893ad9860b2d44fdd9a74b1ce839d88fa5cd3cbd7e07eaa053d65"
+python-versions = ">=3.14.2,<3.15"
+content-hash = "7c6398189f86911834ca135b085d9e7ed56a8872eddf3b42230ab0b05d9ddde0"
